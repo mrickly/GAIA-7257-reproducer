@@ -1,0 +1,3 @@
+org\acme\cache\LookupService.class
+org\acme\cache\RequestScopeBean.class
+org\acme\cache\DispatcherService.class
